@@ -1,0 +1,8 @@
+{
+  "name": "EşitDijital",
+  "description": "Ders notu görsellerini ve PDF sayfalarını kırmızı-yeşil renk körlüğüne (Deuteranopia ve Protanopia) uygun, yüksek kontrastlı hale dönüştürün.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
